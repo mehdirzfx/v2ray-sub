@@ -1,9 +1,16 @@
 {
- "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt": {
+ "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/ss.txt": {
   "count": 1,
-  "first": "2026-11-28",
+  "first": "2026-11-30",
   "kind": "hard",
-  "last": "2026-11-28",
-  "reason": "noconfigs"
+  "last": "2026-11-30",
+  "reason": "empty"
+ },
+ "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/vless.txt": {
+  "count": 1,
+  "first": "2026-11-30",
+  "kind": "hard",
+  "last": "2026-11-30",
+  "reason": "empty"
  }
 }
