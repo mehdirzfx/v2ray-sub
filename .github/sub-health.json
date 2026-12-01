@@ -1,16 +1,1 @@
-{
- "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/ss.txt": {
-  "count": 1,
-  "first": "2026-11-30",
-  "kind": "hard",
-  "last": "2026-11-30",
-  "reason": "empty"
- },
- "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/vless.txt": {
-  "count": 1,
-  "first": "2026-11-30",
-  "kind": "hard",
-  "last": "2026-11-30",
-  "reason": "empty"
- }
-}
+{}
