@@ -5,11 +5,11 @@
 [![Last commit](https://img.shields.io/github/last-commit/mehdirzfx/v2ray-sub?style=flat-square)](https://github.com/mehdirzfx/v2ray-sub/commits/main)
 [![License](https://img.shields.io/github/license/mehdirzfx/v2ray-sub?style=flat-square)](LICENSE)
 
-A curated collection of **875 free public V2Ray / Xray / sing-box subscription links** aggregated from **112 open-source GitHub repositories**. Every link was checked for availability when this list was updated (the URL responds and returns configs), and each source is credited by its GitHub username directly in the link.
+A curated collection of **853 free public V2Ray / Xray / sing-box subscription links** aggregated from **112 open-source GitHub repositories**. Every link was checked for availability when this list was updated (the URL responds and returns configs), and each source is credited by its GitHub username directly in the link.
 
 Paste a subscription link into your client and import many **VLESS, VMess, Trojan, Shadowsocks, Hysteria2 and TUIC** configs at once. Works with v2rayNG, Hiddify, Husi, NekoBox, Streisand, V2Box, v2rayN, NekoRay, Clash Verge and more.
 
-**Last update on: 2026/11/30**
+**Last update on: 2026/12/09**
 
 > Note: This list is a compilation of other repositories. All developers' rights are preserved, and the links are fully specified with the original username in the URL.
 
@@ -74,7 +74,7 @@ Paste a subscription link into your client and import many **VLESS, VMess, Troja
 
 ## Mixed Subscription Links
 
-All-in-one lists that combine several protocols (VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC). Best default choice for most clients. **584 links.**
+All-in-one lists that combine several protocols (VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC). Best default choice for most clients. **571 links.**
 
 ```
 https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt
@@ -646,26 +646,13 @@ https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub4.txt
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub5.txt
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub6.txt
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub8.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub9.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub11.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub12.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub13.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub14.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub15.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub16.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub17.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub18.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub19.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub20.txt
 https://raw.githubusercontent.com/sinavm/SVM/main/docs/subscriptions/alive-stable
 https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/subscriptions/reachable-fast.txt
 ```
 
 ## VLESS Subscription Links
 
-VLESS configs, including VLESS + Reality and VLESS + XHTTP/WS/gRPC where available. **64 links.**
+VLESS configs, including VLESS + Reality and VLESS + XHTTP/WS/gRPC where available. **62 links.**
 
 ```
 https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt
@@ -697,8 +684,6 @@ https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/split/reality.txt
 https://raw.githubusercontent.com/kasesm/Free-Config/main/vless_raw.txt
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/10ium-V2Hub3-vless
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/10ium-V2Hub3-vless
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/Delta_Kronecker_vless
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/Delta_Kronecker_vless
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/vless_servers.txt
 https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/protocols/vless.txt
 https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/protocols/vless_base64.txt
@@ -736,7 +721,7 @@ https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Export/Bas
 
 ## VMess Subscription Links
 
-VMess configs (WebSocket, TCP, gRPC and other transports). **29 links.**
+VMess configs (WebSocket, TCP, gRPC and other transports). **27 links.**
 
 ```
 https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/protocols/vm.txt
@@ -752,8 +737,6 @@ https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vmess.t
 https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vmess_sub.txt
 https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/configs/vmess.txt
 https://raw.githubusercontent.com/MahanKenway/Pusheen-V2Ray/main/configs/vmess_sub.txt
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/Delta-Kronecker_vmess
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/Delta-Kronecker_vmess
 https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/vmess.txt
 https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/vmess
 https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/vmess
@@ -772,7 +755,7 @@ https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/vmess.t
 
 ## Trojan Subscription Links
 
-Trojan configs over TLS. **27 links.**
+Trojan configs over TLS. **25 links.**
 
 ```
 https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/protocols/tr.txt
@@ -784,8 +767,6 @@ https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/ir/tr
 https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/trojan.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/trojan.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/protocols/trojan_base64.txt
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/Delta-Kronecker_trojan
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/Delta-Kronecker_trojan
 https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/trojan.txt
 https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/trojan.txt
 https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/trojan.txt
@@ -806,7 +787,7 @@ https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/tr
 
 ## Shadowsocks Subscription Links
 
-Shadowsocks and ShadowsocksR configs. **35 links.**
+Shadowsocks and ShadowsocksR configs. **33 links.**
 
 ```
 https://raw.githubusercontent.com/pie-with-jam/5ubscrpt10n-Reborn/main/protocols/ss.txt
@@ -825,8 +806,6 @@ https://raw.githubusercontent.com/10ium/V2Hub3/refs/heads/main/Split/Normal/shad
 https://raw.githubusercontent.com/10ium/ScrapeAndCategorize/refs/heads/main/output_configs/ShadowSocks.txt
 https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/ir/shadowsocks.txt
 https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/githubmirror/clean/ss.txt
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/Delta-Kronecker_ss
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/normal/Delta-Kronecker_ss
 https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/python/ss
 https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/ss.txt
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/base64/10ium-V2Hub3-shadowsocks
@@ -867,7 +846,7 @@ https://raw.githubusercontent.com/kort0881/vpn-vless-configs-russia/main/data/gi
 
 ## Clash and Mihomo YAML Links
 
-YAML profiles for Clash, Clash Meta / Mihomo, Clash Verge and compatible clients. **81 links.**
+YAML profiles for Clash, Clash Meta / Mihomo, Clash Verge and compatible clients. **80 links.**
 
 ```
 https://raw.githubusercontent.com/Mosifree/-FREE2CONFIG/refs/heads/main/Clash_Movaghat
@@ -915,7 +894,6 @@ https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/10ium-HiN-VPN-mix.yaml
 https://raw.githubusercontent.com/v2raynnodes/v2rayfree/main/nodes/blues.yaml
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/10ium-V2Hub3-vless.yaml
-https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/Delta-Kronecker_ss.yaml
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/10ium-V2Hub3-reality.yaml
 https://raw.githubusercontent.com/10Dream/sub-mod/main/sub/clash/10ium-HiN-VPN-vless.yaml
 https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml
@@ -1173,7 +1151,7 @@ This repository only aggregates links that are publicly available on the interne
 
 این مخزن مجموعه‌ای از **لینک‌های سابسکریپشن رایگان V2Ray** شامل **VLESS، VMess، Trojan، Shadowsocks، Hysteria2 و TUIC** و پروفایل‌های Clash و sing-box است که از ریپوهای عمومی گیت‌هاب جمع‌آوری شده. هر لینک هنگام به‌روزرسانی از نظر در دسترس بودن بررسی شده و نام سازنده در خود لینک مشخصه.
 
-**آخرین به‌روزرسانی: 2026/11/30**
+**آخرین به‌روزرسانی: 2026/12/09**
 
 ### طرز استفاده از لینک ساب (کانفیگ رایگان V2Ray)
 
