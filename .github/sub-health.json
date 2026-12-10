@@ -1,9 +1,1 @@
-{
- "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt": {
-  "count": 1,
-  "first": "2026-12-09",
-  "kind": "hard",
-  "last": "2026-12-09",
-  "reason": "noconfigs"
- }
-}
+{}
