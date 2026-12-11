@@ -1,1 +1,16 @@
-{}
+{
+ "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/ss.txt": {
+  "count": 1,
+  "first": "2026-12-11",
+  "kind": "hard",
+  "last": "2026-12-11",
+  "reason": "empty"
+ },
+ "https://raw.githubusercontent.com/Shayanthn/V2ray-Tester-Pro/main/working_configs.json": {
+  "count": 1,
+  "first": "2026-12-11",
+  "kind": "hard",
+  "last": "2026-12-11",
+  "reason": "noconfigs"
+ }
+}
