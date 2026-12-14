@@ -5,11 +5,11 @@
 [![Last commit](https://img.shields.io/github/last-commit/mehdirzfx/v2ray-sub?style=flat-square)](https://github.com/mehdirzfx/v2ray-sub/commits/main)
 [![License](https://img.shields.io/github/license/mehdirzfx/v2ray-sub?style=flat-square)](LICENSE)
 
-A curated collection of **833 free public V2Ray / Xray / sing-box subscription links** aggregated from **112 open-source GitHub repositories**. Every link was checked for availability when this list was updated (the URL responds and returns configs), and each source is credited by its GitHub username directly in the link.
+A curated collection of **837 free public V2Ray / Xray / sing-box subscription links** aggregated from **112 open-source GitHub repositories**. Every link was checked for availability when this list was updated (the URL responds and returns configs), and each source is credited by its GitHub username directly in the link.
 
 Paste a subscription link into your client and import many **VLESS, VMess, Trojan, Shadowsocks, Hysteria2 and TUIC** configs at once. Works with v2rayNG, Hiddify, Husi, NekoBox, Streisand, V2Box, v2rayN, NekoRay, Clash Verge and more.
 
-**Last update on: 2026/12/11**
+**Last update on: 2026/12/14**
 
 > Note: This list is a compilation of other repositories. All developers' rights are preserved, and the links are fully specified with the original username in the URL.
 
@@ -74,7 +74,7 @@ Paste a subscription link into your client and import many **VLESS, VMess, Troja
 
 ## Mixed Subscription Links
 
-All-in-one lists that combine several protocols (VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC). Best default choice for most clients. **563 links.**
+All-in-one lists that combine several protocols (VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC). Best default choice for most clients. **567 links.**
 
 ```
 https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt
@@ -294,13 +294,16 @@ https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all.txt
 https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt
 https://raw.githubusercontent.com/svinakraft-maker/FlareFeed/main/public/podpiska.txt
 https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/5.txt
+https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/ir-bypass.txt
+https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/cn-bypass.txt
+https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/ru-bypass.txt
+https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/universal.txt
 https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/main/sub.txt
 https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt
 https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt
 https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/all/configs.txt
 https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/all/configs_base64.txt
-https://raw.githubusercontent.com/pie-with-jam/PulseProxy/main/githubmirror/30.txt
 https://raw.githubusercontent.com/kasesm/Free-Config/main/all_sub.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/configs.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/configs_base64.txt
@@ -1131,7 +1134,7 @@ This repository only aggregates links that are publicly available on the interne
 
 این مخزن مجموعه‌ای از **لینک‌های سابسکریپشن رایگان V2Ray** شامل **VLESS، VMess، Trojan، Shadowsocks، Hysteria2 و TUIC** و پروفایل‌های Clash و sing-box است که از ریپوهای عمومی گیت‌هاب جمع‌آوری شده. هر لینک هنگام به‌روزرسانی از نظر در دسترس بودن بررسی شده و نام سازنده در خود لینک مشخصه.
 
-**آخرین به‌روزرسانی: 2026/12/11**
+**آخرین به‌روزرسانی: 2026/12/14**
 
 ### طرز استفاده از لینک ساب (کانفیگ رایگان V2Ray)
 
