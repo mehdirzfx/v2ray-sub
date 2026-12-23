@@ -1,9 +1,16 @@
 {
- "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt": {
+ "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt": {
   "count": 1,
+  "first": "2026-12-23",
+  "kind": "hard",
+  "last": "2026-12-23",
+  "reason": "empty"
+ },
+ "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-checked.txt": {
+  "count": 2,
   "first": "2026-12-21",
   "kind": "hard",
-  "last": "2026-12-21",
+  "last": "2026-12-23",
   "reason": "noconfigs"
  }
 }
