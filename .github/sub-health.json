@@ -1,16 +1,9 @@
 {
- "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/ss.txt": {
+ "https://raw.githubusercontent.com/Freedom-Guard-Builder/Freedom-Finder/main/out/channels/i10VPN.txt": {
   "count": 1,
-  "first": "2026-12-30",
+  "first": "2026-12-31",
   "kind": "hard",
-  "last": "2026-12-30",
-  "reason": "empty"
- },
- "https://raw.githubusercontent.com/Kolandone/v2raycollector/refs/heads/main/vless.txt": {
-  "count": 1,
-  "first": "2026-12-30",
-  "kind": "hard",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "reason": "empty"
  }
 }
